@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration - Step 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="registration-container">
+        <h1>Event Registration - Step 3</h1>
+        <form id="step3" action="finish.html" method="POST">
+            <label for="event_name">Event Name:</label>
+            <input type="text" id="event_name" name="event_name" required>
+
+            <label for="event_time">Event Time:</label>
+            <input type="time" id="event_time" name="event_time" required>
+
+            <label for="event_duration">Event Duration (in hours):</label>
+            <input type="number" id="event_duration" name="event_duration" min="1" max="24" required>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+    <div class="video-background">
+        <video autoplay muted loop>
+            <source src="C:\Users\monic\Downloads\event managment system\3129595-uhd_3840_2160_30fps.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration - Step 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="registration-container">
+        <h1>Event Registration - Step 2</h1>
+        <form id="step2" action="evereg.html" method="POST">
+            <label for="college">College Name:</label>
+            <input list="colleges" id="college" name="college" required placeholder="Enter college">
+            <datalist id="colleges">
+            <option value="Anna University"></option>
+                <option value="IIT Madras"></option>
+                <option value="PSG Institute of Technology"></option>
+                <option value="Loyola College"></option>
+                <option value="University of Madras"></option>
+                <option value="Vellore Institute of Technology (Chennai Campus)"></option>
+                <option value="SRM Institute of Science and Technology"></option>
+                <option value="DMI College of Engineering"></option>
+                <option value="Panimalar Engineering College"></option>
+                <option value="Sankara Institute of Management Science"></option>
+                <option value="Hindustan Institute of Technology and Science"></option>
+                <option value="College of Engineering, Guindy"></option>
+                <option value="SSN College of Engineering"></option>
+                <option value="Velammal Engineering College"></option>
+                <option value="Shri Sai Ram Engineering College"></option>
+                <option value="Jeppiaar Engineering College"></option>
+                <option value="BSA Crescent Institute of Science and Technology"></option>
+                <option value="SRM Engineering College"></option>
+                <option value="Saveetha College of Technology"></option>
+                <option value="Rajalakshmi College of Engineering"></option>
+                <option value="St Joseph's College Of Engineering"></option>
+            </datalist>
+
+
+            <label for="degree">Degree:</label>
+            <select id="degree" name="degree" required>
+                <option value="" disabled selected>Select your degree</option>
+                <option value="be">B.E.</option>
+                <option value="btech">B.Tech</option>
+                <option value="me">M.E.</option>
+                <option value="mtech">M.Tech</option>
+                <option value="phd">PhD</option>
+                <option value="diploma">Diploma</option>
+            </select>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="" disabled selected>Select your department</option>
+                <option value="computer_science">CSE</option>
+                <option value="electrical_engineering">ECE</option>
+                <option value="mechanical_engineering">Mech</option>
+                <option value="civil_engineering">Civil </option>
+                <option value="business_administration">CSBS</option>
+                <option value="informaton_technology">IT</option>
+                <option value="science">EEE</option>
+                <option value="informaton_technology">AI&DS</option>
+                <option value="science">AI&ML</option>
+            </select>
+
+            <label for="year">Year of Study:</label>
+            <select id="year" name="year" required>
+                <option value="1st">1st Year</option>
+                <option value="2nd">2nd Year</option>
+                <option value="3rd">3rd Year</option>
+                <option value="4th">4th Year</option>
+                <option value="graduate">Graduate</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+            <a href="reg.html">Previous</a>
+        </form>
+        
+    </div>
+    <div class="video-background">
+        <video autoplay muted loop>
+            <source src="C:\Users\monic\Downloads\event managment system\3129595-uhd_3840_2160_30fps.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</body>
+</html>
